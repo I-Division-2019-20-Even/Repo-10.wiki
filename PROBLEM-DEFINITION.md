@@ -19,6 +19,8 @@
 |-----|---------|
 |1|It should sense the disc inserted|
 |2|It should display the no.of discs thrown ad inserted seperately|
+|3|                        |
+|4|                          |
 
 ## PROBLEM DEFINATION
 Design a disc throwing machine which is to be semi automatic and it should be able to reach a minimum distance of 25 feet.
