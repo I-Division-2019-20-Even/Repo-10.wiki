@@ -1,5 +1,6 @@
 # Gathering Pertinent Information
 
+
 [Video 1](https://www.youtube.com/watch?v=0rFILFGE1TU)
 
 [video 2](https://www.youtube.com/watch?v=VvoXtFS03Lw)
@@ -13,10 +14,10 @@ To spin the disc,a motor with a high friction surface attached is pressed agains
 ## Components of disc Throwing machine
 |Sl.No|Components|
 |-----|----------|
-|1|Lipo Battery|
+|1|Lipo Battery of 1000mAh|
 |2|Banana Plugs|
 |3|Drone Motor and Electronic Speed Controller (ESC)|
 |4|Lipo Battery Charger|
 |5|Soldering Kit|
-|6|Electrical Tape|
+|6|Electrical Tape of 300mm|
 |7|Makecourse Coursekit|
