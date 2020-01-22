@@ -3,6 +3,10 @@
 [Video 1](https://www.youtube.com/watch?v=0rFILFGE1TU)
 
 [video 2](https://www.youtube.com/watch?v=VvoXtFS03Lw)
+
+[Video 3](https://www.youtube.com/watch?v=gI8_PMO3XWU)
+
+[Video 4](https://www.youtube.com/watch?v=oHR_D044ObY)
 ## Working mechanism
 To spin the disc,a motor with a high friction surface attached is pressed against the disc is supported by a point contact.the disc is spun by the motor and then dropped onto the shuttle then shot forward 
 
