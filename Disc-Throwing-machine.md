@@ -12,9 +12,9 @@
 To spin the disc,a motor with a high friction surface attached is pressed against the disc is supported by a point contact.the disc is spun by the motor and then dropped onto the shuttle then shot forward 
 
 ## Components of disc Throwing machine
-|Sl.No|Components|
-|-----|----------|
-|1|Lipo Battery of 1000mAh|
+|Sl.No|Components|Pictures|
+|-----|----------|--------|
+|1|Lipo Battery of 1000mAh|![hih](https://images.search.yahoo.com/search/images;_ylt=Awr9DWsFvSleMBsAlgSJzbkF?p=lipo+battery&fr=mcafee&imgsz=small&fr2=p%3As%2Cv%3Ai#id=1&iurl=https%3A%2F%2Fimages-na.ssl-images-amazon.com%2Fimages%2FI%2F415qdD8eusL._AC_UL160_SR160%2C160_.jpg&action=click)![fdgd](https://images.search.yahoo.com/search/images;_ylt=Awr9DWsFvSleMBsAlgSJzbkF?p=lipo+battery&fr=mcafee&imgsz=small&fr2=p%3As%2Cv%3Ai#id=1&iurl=https%3A%2F%2Fimages-na.ssl-images-amazon.com%2Fimages%2FI%2F415qdD8eusL._AC_UL160_SR160%2C160_.jpg&action=click)
 |2|Banana Plugs|
 |3|Drone Motor and Electronic Speed Controller (ESC)|
 |4|Lipo Battery Charger|
