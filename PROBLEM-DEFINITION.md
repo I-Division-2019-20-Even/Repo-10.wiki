@@ -5,7 +5,7 @@
 |1|Machine should be semi automatic|
 |2|Machine must work on battery|
 |3|Machine must be portable|
-|4|                       |
+|4|Machine should be good designed|                      |
 ## CONSTRAINTS
 |Sl.No|Constraints|
 |-----|-----------|
@@ -18,9 +18,9 @@
 |Sl.No|Functions|
 |-----|---------|
 |1|It should sense the disc inserted|
-|2|It should display the no.of discs thrown ad inserted seperately|
-|3|                        |
-|4|                          |
+|2|It should display the no.of discs thrown and inserted seperately|
+|3|It should be able to throw at maximum distance|
+|4|It should be able to hit target |
 
 ## PROBLEM DEFINATION
 Design a disc throwing machine which is to be semi automatic and it should be able to reach a minimum distance of 25 feet.
