@@ -5,7 +5,8 @@
 |1|Machine should be semi automatic|
 |2|Machine must work on battery|
 |3|Machine must be portable|
-|4|Machine should be good designed|                      |
+|4|Machine should be good designed|
+|5|It should throw the disc at larger distance|                      |
 ## CONSTRAINTS
 |Sl.No|Constraints|
 |-----|-----------|
