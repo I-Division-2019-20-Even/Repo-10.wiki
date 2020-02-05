@@ -2,10 +2,10 @@
 ## OBJECTIVES
 |Sl.No|Objectives|
 |-----|----------|
-|1|Machine should be semi automatic|
-|2|Machine must work on battery|
-|3|Machine must be portable|
-|4|Machine should be good designed|
+|1|Semi automatic|
+|2|Store disc|
+|3|Portability|
+|4|Set the distance|
 |5|It should throw the disc at larger distance|                      |
 ## CONSTRAINTS
 |Sl.No|Constraints|
