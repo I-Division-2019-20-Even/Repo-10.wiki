@@ -23,6 +23,8 @@
 |2|It should display the no.of discs thrown and inserted seperately|
 |3|Distance should be set|
 |4|Storing the disc|
+|5|There should not be time lag for launching|
+|6|
 
 ## PROBLEM DEFINATION
 Design a disc throwing machine which is to be semi automatic and it should be able to reach a minimum distance of 25 feet.
