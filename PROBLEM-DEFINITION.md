@@ -3,25 +3,26 @@
 |Sl.No|Objectives|
 |-----|----------|
 |1|Semi automatic|
-|2|Store disc|
+|2| |
 |3|Portability|
-|4|Set the distance|
+|4|Hit the target|
 |5|It should throw the disc at larger distance|                      |
 ## CONSTRAINTS
 |Sl.No|Constraints|
 |-----|-----------|
-|1|Disc thrown should reach max.25 to 30 feet|
+|1|Disc thrown should reach max 8-10 feet|
 |2|Disc thrown per minute should be  3-4|
 |3|Size of disc should be 10cm in diameter|
 |4|Dimension of the machine can be 2*3 feet|
-|5|Cost of the machine ,must be within Rs.2000|  
+|5|Cost of the machine ,must be within Rs.4000|
+|6|  
 ## FUNCTIONS
 |Sl.No|Functions|
 |-----|---------|
 |1|It should sense the disc inserted|
 |2|It should display the no.of discs thrown and inserted seperately|
-|3|It should be able to throw at maximum distance|
-|4|It should be able to hit target |
+|3|Distance should be set|
+|4|Storing the disc|
 
 ## PROBLEM DEFINATION
 Design a disc throwing machine which is to be semi automatic and it should be able to reach a minimum distance of 25 feet.
