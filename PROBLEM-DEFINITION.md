@@ -1,5 +1,17 @@
 # Need Statement:-Disc Throwing Machine
-|Questions|
+|Sl.no|Questions|Answers|Objective/Function/Constraint|
+|-----|---------|-------|-----------------------------|
+|2|Should the machine be automatic or manual|Semiautomatic|Objective|
+|3|How far the disc should reach|It should be upto 25 to 30 feet|Constraint|
+|4|At a time how many disc can throw|It should be only one|Constraint|
+|5|It should work through battery or Electricity|It should work on battery|Objective|
+|6|what should be size of the disc|Maximum 10cm disc|Constraint|
+|7|What should be the size of the Machine|Dimensions 2x3feet|constarint|
+|8|Machine should be portable or fixed|The machine should be portable|Objective|
+|9|What other features are expected|It should sense the disc|Function|
+||                              |It should be able to display the no.of disc thrown and inserted seperately|Function|
+|10|How much machine can cost|It should be with Rs2000|Constraint| 
+
 ## OBJECTIVES
 |Sl.No|Objectives|
 |-----|----------|
