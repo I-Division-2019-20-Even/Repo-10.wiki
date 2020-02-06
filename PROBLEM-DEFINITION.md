@@ -16,10 +16,10 @@
 |Sl.No|Objectives|
 |-----|----------|
 |1|Semi automatic|
-|2| |
+|2|cost |
 |3|Portability|
 |4|Hit the target|
-|5|It should throw the disc at larger distance|                      |
+|5|It should throw the disc at large distance|                      |
 ## CONSTRAINTS
 |Sl.No|Constraints|
 |-----|-----------|
