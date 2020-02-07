@@ -28,7 +28,7 @@
 |3|Size of disc should be 10cm in diameter|
 |4|Dimension of the machine can be 2*3 feet|
 |5|Cost of the machine ,must be within Rs.4000|
-|6|  
+|6| Damaged disc should not be thrown|
 ## FUNCTIONS
 |Sl.No|Functions|
 |-----|---------|
@@ -37,9 +37,9 @@
 |3|Distance should be set|
 |4|Storing the disc|
 |5|There should not be time lag for launching|
-|6|
+|6|To control the speed of the disc|
 
 ## PROBLEM DEFINATION
-Design a disc throwing machine which is to be semi automatic and it should be able to reach a minimum distance of 25 feet.
+Design a disc throwing machine which is to be semi automatic and it should be able to reach a minimum distance of 8-10 feet.
 It should throw one disc at once. The number of discs to be thrown per minute at least 3 to 4.It should work on battery instead of electricity.The disc should be of maximum 10 cm in diameter.The dimension of the machine should be 2x3 feet.
-The machine should be portable, and the cost should be within Rs 2000 .The main function of the machine should be able to sense the disc and throw the disc at the mentioned distance.The number of discs inserted and thrown must be displayed. 
+The machine should be portable, and the cost should be within Rs 4000 .The main function of the machine should be able to sense the disc and throw the disc at the mentioned distance.The number of discs inserted and thrown must be displayed.The speed of the disc is also to be controlled. 
