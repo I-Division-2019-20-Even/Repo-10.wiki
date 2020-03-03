@@ -9,4 +9,7 @@
 |5|Bluetooth module|  |HC05/06|1|
 |6|Dsic | Plastic | Diameter 10 cm|5|
 |7|Supporting rods|Aluminium| 8mm |4|
-|
+|8|Jumper wire | | Male to female|50|
+|9|Ardunio |   |AURDUNIO MEGA 2560|1|
+|10|Relay module |  | single channel relay|1|
+
