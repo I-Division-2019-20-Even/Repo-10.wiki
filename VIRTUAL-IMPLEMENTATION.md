@@ -4,8 +4,8 @@
 ## DC MOTOR CIRCUIT DIAGRAM
 ![IMAGE](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/dc%20motor.PNG)
 
-3D MODEL
-
+## 3D MODEL
+![IMAGE](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/model.PNG)
 
 
 
