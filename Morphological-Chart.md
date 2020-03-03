@@ -1,9 +1,10 @@
+## Flow chart
 ![Image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/2020-02-07%20(3).png)
 
 
 
-
-![Image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/2020-02-07%20(2).png)
+## Flow chart
+![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/ss.PNG)
 
 
 
