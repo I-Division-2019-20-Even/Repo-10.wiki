@@ -13,6 +13,9 @@
 ## Code for working of Dc motor
 ![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/dc%20code.PNG)
 
+## Sub system of launching the disc
+![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/rashim.PNG)
+
 
 # BILL OF MATERIAL
 
