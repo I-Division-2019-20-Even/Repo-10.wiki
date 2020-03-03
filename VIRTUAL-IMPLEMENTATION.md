@@ -10,7 +10,8 @@
 ## Sub system of Disc loading unit
 ![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/unnati.PNG)
 
-
+## Code for working of Dc motor
+![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/dc%20code.PNG)
 
 
 # BILL OF MATERIAL
