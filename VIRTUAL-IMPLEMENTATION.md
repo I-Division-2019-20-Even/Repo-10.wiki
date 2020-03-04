@@ -6,6 +6,7 @@
 ![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/aishu.PNG)
 
 ## 3D MODEL
+![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/a.PNG)
 
 
 ## Sub system of Disc loading unit
@@ -16,6 +17,7 @@
 
 ## Sub system of launching the disc
 ![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/rashim.PNG)
+## FLOW CHART
 
 
 # BILL OF MATERIAL
