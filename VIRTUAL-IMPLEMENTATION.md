@@ -2,10 +2,11 @@
 ![IMAGE](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/stepper.PNG)
 
 ## DC MOTOR CIRCUIT DIAGRAM
-![IMAGE](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/dc%20motor.PNG)
+
+![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/aishu.PNG)
 
 ## 3D MODEL
-![IMAGE](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/model.PNG)
+
 
 ## Sub system of Disc loading unit
 ![image](https://github.com/I-Division-2019-20-Even/Repo-10/blob/master/unnati.PNG)
@@ -32,4 +33,5 @@
 |9|Ardunio |   |AURDUNIO MEGA 2560|1|
 |10|Relay module |  | single channel relay|1|
 |11|Bread  board|   |   |1|
+|12|Rotary potienometer|   |10k ohm linera|1|
 
