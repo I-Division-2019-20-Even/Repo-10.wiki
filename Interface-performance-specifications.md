@@ -7,15 +7,15 @@
 
 |Disc handling unit|Disc launching unit|
 |------------------|-------------------|
-|Material interaction|                 |
-|Data interaction|                     |
-|Spatial interaction|                  |
+|Material interaction| yes             |
+|Data interaction|       no            |
+|Spatial interaction|    yes              |
 
 
 
 
 |Disc launching unit|Disc handling unit|
 |-------------------|------------------|
-|Material interaction|                 |
-|Data interaction|                     |
-|Spatial interaction|                  |
+|Material interaction|      yes           |
+|Data interaction|          yes           |
+|Spatial interaction|         no         |
